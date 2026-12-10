@@ -1,0 +1,15 @@
+# Versions-Updates sind ueber open-pull-requests-limit 0 ausgeschaltet.
+# Security-Update-PRs bleiben aktiv und werden ueber groups als Sammel-PR je
+# Eintrag gebuendelt.
+version: 2
+updates:
+  - package-ecosystem: "uv"
+    directory: "/"
+    schedule:
+      interval: "weekly"
+    groups:
+      sicherheit:
+        applies-to: security-updates
+        patterns:
+          - "*"
+    open-pull-requests-limit: 0
